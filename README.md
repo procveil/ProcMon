@@ -1,7 +1,7 @@
 # ProcMon
 
 Download latest version from Releases:       
-https://github.com/procyn/ProcMon/releases/tag/v4.01
+https://github.com/prcmon/ProcMon/releases/tag/v4.01
 
 ## Introduction
 
@@ -51,4 +51,4 @@ When examining a boot trace, begin with process and file-system activity around 
 
 ProcMon can also generate profiling events for active threads. Profiling records thread CPU consumption and context-switch information between samples and can include thread stacks. This is useful when the problem is excessive CPU rather than failed I/O. Instead of filtering for an error result, identify the process or thread with recurring profiling activity and inspect repeated stacks to determine which code path consumes processor time.
 
-For effective troubleshooting, keep boot tracing and CPU profiling targeted. Since both can produce substantial amounts of data, start by identifying the specific symptom, keep capture sessions as short as possible, and use summaries and filters to narrow down the results before inspecting individual events.
+When diagnosing performance issues, focus your boot traces and CPU profiles on the problem at hand. These tools can generate large volumes of data, so clearly define what you're investigating, limit the capture window, and apply summaries and filters to isolate relevant information before diving into individual events.
